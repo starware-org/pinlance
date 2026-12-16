@@ -1,1 +1,7 @@
 Heyo!
+
+## Comandos aurudos
+```bash
+# iniciar o treco
+npm start
+```
