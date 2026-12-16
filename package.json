@@ -1,0 +1,25 @@
+{
+  "name": "pinlance",
+  "version": "26.12.16",
+  "description": "uma plataforma de freelancing",
+  "homepage": "https://github.com/starware-org/pinlance#readme",
+
+
+  "bugs": {
+    "url": "https://github.com/starware-org/pinlance/issues"
+  },
+
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/starware-org/pinlance.git"
+  },
+
+  "license": "MIT",
+  "author": "starware",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo no error, dummy && exit 1",
+    "start": "node index.js"
+  }
+}
