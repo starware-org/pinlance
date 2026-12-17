@@ -1,2 +1,5 @@
 # dev noise
 /node_modules/
+.env
+.env.*
+!.env.example

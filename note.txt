@@ -5,3 +5,13 @@ Heyo!
 # iniciar o treco
 npm start
 ```
+
+## Ligação local à base de dados
+
+1. Inicie o MySQL pelo XAMPP.
+2. No phpMyAdmin, importe `database/schema.sql` para criar a base de dados `pinlance` e a tabela de utilizadores.
+3. Copie `.env.example` para `.env`. Ajuste `DB_USER`, `DB_PASSWORD` e os restantes valores se a configuração local for diferente.
+4. Instale as dependências com `npm install` e inicie o servidor com `npm start`.
+5. Abra `http://localhost:8080/admin/users.html` para criar, consultar e apagar utilizadores de teste.
+
+A API desta página só funciona se `TEST_USERS_ENABLED=true`, não funciona com `NODE_ENV=production` e só aceita pedidos locais. Não armazena palavras-passe e não deve ser usada em produção.
